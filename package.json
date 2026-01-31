@@ -1,0 +1,14 @@
+{
+  "name": "telehealth-backend",
+  "version": "1.0.0",
+  "description": "Telehealth backend API",
+  "main": "servers.js",
+  "scripts": {
+    "start": "node servers.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
